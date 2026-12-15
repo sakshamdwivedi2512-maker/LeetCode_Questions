@@ -6,6 +6,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0042-trapping-rain-water](https://github.com/sakshamdwivedi2512-maker/LeetCode_Questions/tree/main/0042-trapping-rain-water/) | Hard |
 | [0169-majority-element](https://github.com/sakshamdwivedi2512-maker/LeetCode_Questions/tree/main/0169-majority-element/) | Easy |
 | [0410-split-array-largest-sum](https://github.com/sakshamdwivedi2512-maker/LeetCode_Questions/tree/main/0410-split-array-largest-sum/) | Hard |
 ## Binary Search
@@ -15,6 +16,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0042-trapping-rain-water](https://github.com/sakshamdwivedi2512-maker/LeetCode_Questions/tree/main/0042-trapping-rain-water/) | Hard |
 | [0410-split-array-largest-sum](https://github.com/sakshamdwivedi2512-maker/LeetCode_Questions/tree/main/0410-split-array-largest-sum/) | Hard |
 ## Greedy
 | Problem Name | Difficulty |
@@ -44,4 +46,16 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0169-majority-element](https://github.com/sakshamdwivedi2512-maker/LeetCode_Questions/tree/main/0169-majority-element/) | Easy |
+## Two Pointers
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0042-trapping-rain-water](https://github.com/sakshamdwivedi2512-maker/LeetCode_Questions/tree/main/0042-trapping-rain-water/) | Hard |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0042-trapping-rain-water](https://github.com/sakshamdwivedi2512-maker/LeetCode_Questions/tree/main/0042-trapping-rain-water/) | Hard |
+## Monotonic Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0042-trapping-rain-water](https://github.com/sakshamdwivedi2512-maker/LeetCode_Questions/tree/main/0042-trapping-rain-water/) | Hard |
 <!---LeetCode Topics End-->
