@@ -7,6 +7,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/sakshamdwivedi2512-maker/LeetCode_Questions/tree/main/0042-trapping-rain-water/) | Hard |
+| [0053-maximum-subarray](https://github.com/sakshamdwivedi2512-maker/LeetCode_Questions/tree/main/0053-maximum-subarray/) | Medium |
 | [0169-majority-element](https://github.com/sakshamdwivedi2512-maker/LeetCode_Questions/tree/main/0169-majority-element/) | Easy |
 | [0229-majority-element-ii](https://github.com/sakshamdwivedi2512-maker/LeetCode_Questions/tree/main/0229-majority-element-ii/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/sakshamdwivedi2512-maker/LeetCode_Questions/tree/main/0410-split-array-largest-sum/) | Hard |
@@ -18,6 +19,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/sakshamdwivedi2512-maker/LeetCode_Questions/tree/main/0042-trapping-rain-water/) | Hard |
+| [0053-maximum-subarray](https://github.com/sakshamdwivedi2512-maker/LeetCode_Questions/tree/main/0053-maximum-subarray/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/sakshamdwivedi2512-maker/LeetCode_Questions/tree/main/0410-split-array-largest-sum/) | Hard |
 ## Greedy
 | Problem Name | Difficulty |
@@ -35,6 +37,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0053-maximum-subarray](https://github.com/sakshamdwivedi2512-maker/LeetCode_Questions/tree/main/0053-maximum-subarray/) | Medium |
 | [0169-majority-element](https://github.com/sakshamdwivedi2512-maker/LeetCode_Questions/tree/main/0169-majority-element/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
